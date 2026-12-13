@@ -5,6 +5,9 @@
 
 | Repo | Description |  |
 | :--- | :--- | :--- |
+| **365positions** | ATS tracker | `Jupyter Notebook` |
+| **verov** | - | `Shell` |
+| **awesome-webmcp-sites** | Live websites that expose tools to AI agents with WebMCP, verified in a real browser and re-checked every week. | `Nix/Lisp` |
 | **scrim-nix** | Nix flake for scrim, a minimal headless browser for AI agents. | `Nix` |
 | **awesome-webmcp-yigitkonur** | A curated list of WebMCP resources – the new web standard that lets websites expose structured tools for AI agents. Replace screen-scraping with reliable, schema-driven interaction. Includes specs, SDKs, demos, tutorials, and platform integrations for Chrome 146+. Learn how to make your site AI-agent ready. | `Nix/Lisp` |
 | **awesome-webmcp-wml** | 🤖 A curated list of awesome things related to the WebMCP proposal | `Nix/Lisp` |
@@ -18,7 +21,6 @@
 | **Web_API_MCP2** | MCP Server that wraps an API. It adds value by taking care of SaaS-specific quirks, and providing dev-tools to write scripts, and providing all 'Resources' needed to go from 0 to 100 (exhaustive list of config settings, glossary, config recipies, others). | `Python` |
 | **POPP-widgets** | Userscripts that extend a SaaS with two crucial functions - click through pagination and calculate USD, and open and cross-link a TS ticket from all details known about a transaction. | `JavaScript` |
 | **PayRam-Operator** | PayRam stack test | `Nix/Lisp` |
-| **365positions** | ATS tracker | `Python` |
 | **local-ai** | Client-side tools, prompts and personas for the local AI services on m5 (llama-swap gateway: LLM, STT, later TTS and diffusion) | `Python` |
 | **Agent-Lab** | Agent fleet & infra on a remote PVE (isolated bridge). Distributed VMs: tiny ingress gateway, agentic controller (King), governance (State), agents (Lab, Sandbox), egress for reputation control. Based on NixOS. | `Python` |
 | **MtW** | Mount Washington caller incident  | `Nix/Lisp` |
@@ -39,5 +41,5 @@
 | **V-You/zerohash-settlement-health-mcp** | Diagnose Trade & Transact issues in seconds, directly where the logs are, get actionable results.   | `Python` |
 | **V-You/Swarmia_MCP** | Documentation DevEx for Swarmia. Check commit hygiene and get actionable advice directly in your IDE. | `Python` |
 
-*Last automated sync: 2026-12-06 (GitHub Actions)*
+*Last automated sync: 2026-12-13 (GitHub Actions)*
 <!-- PROJECTS_END -->
