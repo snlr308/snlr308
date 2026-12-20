@@ -5,6 +5,9 @@
 
 | Repo | Description |  |
 | :--- | :--- | :--- |
+| **OSSDrop** | Discover and launch open-source software. OSSDrop is a community-curated Product Hunt alternative where developers share projects, find tools, vote, and discuss. | `Nix/Lisp` |
+| **awesome-agentic-web** | A curated list of awesome resources for the agentic web - the protocols, SDKs, and specs that let AI agents discover, understand, and act on websites (MCP, ACP, AP2, A2A, llms.txt). | `Nix/Lisp` |
+| **three.ws** | Give your AI agent a 3D body: rigged GLB avatars from text or a photo, an LLM brain, a Solana wallet, a one-tag embed. | `Nix/Lisp` |
 | **365positions** | ATS tracker | `Jupyter Notebook` |
 | **verov** | - | `Shell` |
 | **awesome-webmcp-sites** | Live websites that expose tools to AI agents with WebMCP, verified in a real browser and re-checked every week. | `Nix/Lisp` |
@@ -28,6 +31,8 @@
 | **slack-mcp** | - | `Nix/Lisp` |
 | **Token-Rotation-Tool** | Periodically rotate an API token. Showcase for the power of Web API MCP Server (2025-11). Superseeded by "Api Tokens Operations" (2026-03). | `Python` |
 | **nyancat-adventures** | 2-player cooperative Nyan Cat platformer game. Jump across platforms, collect coins, defeat long-cats, and unlock clothing sets with special powers! | `HTML` |
+| **V-You/overnightcamera-app** | Prove once and for all if Santa exists! Compare with your team to trace his sleigh through the night. | `HTML` |
+| **V-You/overnightcamera** | Prove once and for all if Santa exists! Compare with your team to trace his sleigh through the night. | `Swift` |
 | **V-You/sunnyvale-onions-and-honey** | Where your shopping agent gets root access to produce! Faux online shop, integrating Evervault and ag-entic commerce. | `TypeScript` |
 | **V-You/Web-API_Extension** | Browser-native, zero-infrastructure alternative to MCP that uses the active SaaS tab for context binding, executes logic locally, and minimizes data exposure. | `TypeScript` |
 | **V-You/twist-the-knife** | Collection of useful agent skills to burn something to the ground. | `Python` |
@@ -41,5 +46,5 @@
 | **V-You/zerohash-settlement-health-mcp** | Diagnose Trade & Transact issues in seconds, directly where the logs are, get actionable results.   | `Python` |
 | **V-You/Swarmia_MCP** | Documentation DevEx for Swarmia. Check commit hygiene and get actionable advice directly in your IDE. | `Python` |
 
-*Last automated sync: 2026-12-13 (GitHub Actions)*
+*Last automated sync: 2026-12-20 (GitHub Actions)*
 <!-- PROJECTS_END -->
